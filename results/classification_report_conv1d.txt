@@ -1,0 +1,20 @@
+                           precision    recall  f1-score   support
+
+              OAF_Fear       1.00      1.00      1.00        61
+ OAF_Pleasant_surprise       0.98      0.88      0.93        68
+               OAF_Sad       1.00      1.00      1.00        73
+             OAF_angry       1.00      1.00      1.00        67
+           OAF_disgust       0.94      0.94      0.94        62
+             OAF_happy       0.91      1.00      0.95        53
+           OAF_neutral       1.00      1.00      1.00        47
+             YAF_angry       1.00      0.96      0.98        72
+           YAF_disgust       0.96      1.00      0.98        67
+              YAF_fear       1.00      0.98      0.99        47
+             YAF_happy       1.00      1.00      1.00        54
+           YAF_neutral       1.00      1.00      1.00        44
+YAF_pleasant_surprised       0.94      0.99      0.96        68
+               YAF_sad       1.00      1.00      1.00        57
+
+              accuracy                           0.98       840
+             macro avg       0.98      0.98      0.98       840
+          weighted avg       0.98      0.98      0.98       840
